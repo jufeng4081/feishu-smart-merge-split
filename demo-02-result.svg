@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#F5F7FA" rx="12"/>
+  <text x="24" y="36" fill="#333" font-size="18" font-weight="bold" font-family="Arial, sans-serif">多列智能合并/拆分 — 使用示例</text>
+  <rect x="24" y="56" width="360" height="200" rx="8" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="36" y="82" fill="#E64A19" font-size="14" font-weight="bold" font-family="Arial, sans-serif">合并示例（按模板合并）</text>
+  <rect x="36" y="96" width="80" height="28" rx="4" fill="#FFF3E0"/><text x="44" y="116" fill="#E65100" font-size="11" font-weight="bold" font-family="Arial, sans-serif">姓氏</text>
+  <rect x="124" y="96" width="80" height="28" rx="4" fill="#FFF3E0"/><text x="132" y="116" fill="#E65100" font-size="11" font-weight="bold" font-family="Arial, sans-serif">名字</text>
+  <rect x="212" y="96" width="160" height="28" rx="4" fill="#E8F5E9"/><text x="220" y="116" fill="#2E7D32" font-size="11" font-weight="bold" font-family="Arial, sans-serif">合并结果</text>
+  <line x1="36" y1="130" x2="372" y2="130" stroke="#F0F0F0" stroke-width="1"/>
+  <text x="44" y="152" fill="#333" font-size="13" font-family="Arial, sans-serif">张</text>
+  <text x="132" y="152" fill="#333" font-size="13" font-family="Arial, sans-serif">三</text>
+  <text x="220" y="152" fill="#333" font-size="13" font-family="Arial, sans-serif" font-weight="bold">张三您好！</text>
+  <line x1="36" y1="164" x2="372" y2="164" stroke="#F5F5F5" stroke-width="1"/>
+  <text x="44" y="186" fill="#333" font-size="13" font-family="Arial, sans-serif">李</text>
+  <text x="132" y="186" fill="#333" font-size="13" font-family="Arial, sans-serif">四</text>
+  <text x="220" y="186" fill="#333" font-size="13" font-family="Arial, sans-serif" font-weight="bold">李四您好！</text>
+  <line x1="36" y1="198" x2="372" y2="198" stroke="#F5F5F5" stroke-width="1"/>
+  <text x="44" y="220" fill="#333" font-size="13" font-family="Arial, sans-serif">王</text>
+  <text x="132" y="220" fill="#333" font-size="13" font-family="Arial, sans-serif">五</text>
+  <text x="220" y="220" fill="#333" font-size="13" font-family="Arial, sans-serif" font-weight="bold">王五您好！</text>
+  <text x="44" y="244" fill="#999" font-size="11" font-family="Arial, sans-serif">模板：{1} {2}您好！</text>
+  <rect x="400" y="56" width="376" height="200" rx="8" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="412" y="82" fill="#E64A19" font-size="14" font-weight="bold" font-family="Arial, sans-serif">拆分示例（按逗号拆分）</text>
+  <rect x="412" y="96" width="160" height="28" rx="4" fill="#FFF3E0"/><text x="420" y="116" fill="#E65100" font-size="11" font-weight="bold" font-family="Arial, sans-serif">源文本</text>
+  <rect x="580" y="96" width="180" height="28" rx="4" fill="#E8F5E9"/><text x="588" y="116" fill="#2E7D32" font-size="11" font-weight="bold" font-family="Arial, sans-serif">拆分结果（第2段）</text>
+  <line x1="412" y1="130" x2="760" y2="130" stroke="#F0F0F0" stroke-width="1"/>
+  <text x="420" y="152" fill="#333" font-size="12" font-family="Arial, sans-serif">苹果,香蕉,橘子</text>
+  <text x="588" y="152" fill="#333" font-size="13" font-family="Arial, sans-serif" font-weight="bold">香蕉</text>
+  <line x1="412" y1="164" x2="760" y2="164" stroke="#F5F5F5" stroke-width="1"/>
+  <text x="420" y="186" fill="#333" font-size="12" font-family="Arial, sans-serif">北京,上海,广州</text>
+  <text x="588" y="186" fill="#333" font-size="13" font-family="Arial, sans-serif" font-weight="bold">上海</text>
+  <line x1="412" y1="198" x2="760" y2="198" stroke="#F5F5F5" stroke-width="1"/>
+  <text x="420" y="220" fill="#333" font-size="12" font-family="Arial, sans-serif">前端,后端,测试,运维</text>
+  <text x="588" y="220" fill="#333" font-size="13" font-family="Arial, sans-serif" font-weight="bold">后端</text>
+  <text x="420" y="244" fill="#999" font-size="11" font-family="Arial, sans-serif">分隔符：逗号 | 目标列：第2段</text>
+  <rect x="24" y="272" width="752" height="200" rx="8" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="36" y="298" fill="#333" font-size="14" font-weight="bold" font-family="Arial, sans-serif">AI 智能合并/拆分（智能模式）</text>
+  <rect x="36" y="312" width="352" height="140" rx="6" fill="#FFF8E1" stroke="#FFE082" stroke-width="1"/>
+  <text x="48" y="336" fill="#F57F17" font-size="13" font-weight="bold" font-family="Arial, sans-serif">🤖 AI 智能合并</text>
+  <text x="48" y="360" fill="#444" font-size="12" font-family="Arial, sans-serif">自动识别字段内容特征</text>
+  <text x="48" y="380" fill="#444" font-size="12" font-family="Arial, sans-serif">地址类 → 直接拼接 | 姓名类 → 空格连接</text>
+  <text x="48" y="400" fill="#444" font-size="12" font-family="Arial, sans-serif">规格类含数字单位 → 空格连接 | 一般 → 逗号连接</text>
+  <text x="48" y="424" fill="#999" font-size="11" font-family="Arial, sans-serif">无需配置分隔符，AI 自动判断最佳合并方式</text>
+  <rect x="404" y="312" width="352" height="140" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="1"/>
+  <text x="416" y="336" fill="#1565C0" font-size="13" font-weight="bold" font-family="Arial, sans-serif">🤖 AI 智能拆分</text>
+  <text x="416" y="360" fill="#444" font-size="12" font-family="Arial, sans-serif">自动识别文本中的分隔模式</text>
+  <text x="416" y="380" fill="#444" font-size="12" font-family="Arial, sans-serif">逗号分隔 → 按逗号拆分 | 空格分隔 → 按空格拆分</text>
+  <text x="416" y="400" fill="#444" font-size="12" font-family="Arial, sans-serif">混合分隔 → 自动选择最合适的拆分方式</text>
+  <text x="416" y="424" fill="#999" font-size="11" font-family="Arial, sans-serif">支持复杂格式的智能识别与拆分</text>
+  <rect x="24" y="472" width="752" height="30" rx="8" fill="#FFF3E0"/>
+  <text x="36" y="492" fill="#E65100" font-size="13" font-family="Arial, sans-serif">✅ 3 种合并模式 + 3 种拆分模式 · 纯本地处理 · 无需 API</text>
+</svg>

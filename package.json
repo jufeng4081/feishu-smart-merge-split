@@ -1,0 +1,21 @@
+{
+  "name": "feishu-smart-merge-split",
+  "version": "1.0.0",
+  "description": "多列智能合并/拆分字段捷径 - 灵活合并多列数据或智能拆分文本",
+  "main": "index.js",
+  "scripts": {
+    "start": "block-basekit-cli start:field",
+    "build": "block-basekit-cli build:field",
+    "pack": "block-basekit-cli pack:field",
+    "dev": "block-basekit-cli dev:field"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@lark-opdev/block-basekit-cli": "1.0.5",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@lark-opdev/block-basekit-server-api": "1.0.6"
+  }
+}
